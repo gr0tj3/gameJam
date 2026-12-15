@@ -252,7 +252,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad663187acf61504b85dc965b53a1530, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  moveSpeed: 4.2
+  moveSpeed: 4.5
   target: {fileID: 1131132870}
 --- !u!61 &498275226
 BoxCollider2D:
