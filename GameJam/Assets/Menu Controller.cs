@@ -16,4 +16,20 @@ public class StartMenuController : MonoBehaviour
 #endif
         Application.Quit();
     }
+
+
+    public void OnGoBack()
+    {
+        SceneManager.LoadScene("Menu Scene");
+    }
+
+    public void OnExplanation()
+    {
+        SceneManager.LoadScene("Explain");
+    }
+
+    public void Home()
+    {
+        SceneManager.LoadScene("Menu Scene");
+    }
 }
